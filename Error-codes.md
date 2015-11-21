@@ -8,3 +8,12 @@ Steps to reproduce:
 Steps to resolve:
 - Have user clear browser cache
 - Have user delete all cookies
+
+## 0x2
+***Table resident insert error***
+
+Steps to reproduce:
+- Attempt to insert a malformed record into the table `residents`
+
+Steps to resolve:
+- Verify that SQL code is correct and that all inputs are in the correct format and correct variable type.
