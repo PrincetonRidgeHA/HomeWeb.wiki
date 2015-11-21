@@ -17,3 +17,12 @@ Steps to reproduce:
 
 Steps to resolve:
 - Verify that SQL code is correct and that all inputs are in the correct format and correct variable type.
+
+## 0x3
+***Testing area auth key error***
+
+Steps to reproduce:
+- Navigate to `~/test/:authkey/:testpage` where `:authkey` is not equal to the development auth key.
+
+Steps to resolve:
+- Verify that the field `:authkey` is equal to the development auth key set by the environment or hard-coded into the site.
